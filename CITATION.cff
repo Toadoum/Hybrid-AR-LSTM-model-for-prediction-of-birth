@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+title: "Hybrid AR–LSTM model for birth-rate prediction"
+message: "If you use this work, please cite it as below."
+type: software
+authors:
+  - family-names: "Toadoum Sari"
+    given-names: "Sakayo"
+repository-code: "https://github.com/Toadoum/Hybrid-AR-LSTM-model-for-prediction-of-birth"
+url: "https://github.com/Toadoum/Hybrid-AR-LSTM-model-for-prediction-of-birth"
+abstract: >-
+  A hybrid time-series forecasting model that combines an autoregressive (AR)
+  model with an LSTM network. The AR model captures the linear component of the
+  series; the LSTM learns the nonlinear residual the AR leaves behind; the final
+  forecast is their sum. Applied to birth-rate prediction.
+keywords:
+  - time series
+  - forecasting
+  - ARIMA
+  - LSTM
+  - hybrid model
+  - deep learning
+license: MIT
+year: 2019

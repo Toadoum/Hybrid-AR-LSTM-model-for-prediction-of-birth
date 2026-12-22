@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="340" viewBox="0 0 1280 340" role="img" aria-label="Hybrid AR-LSTM model — linear plus nonlinear time-series forecasting of birth rates">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1020"/>
+      <stop offset="1" stop-color="#141B33"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7DD3FC"/>
+      <stop offset="1" stop-color="#A78BFA"/>
+    </linearGradient>
+    <style>
+      .t { font-family: ui-sans-serif, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+    </style>
+  </defs>
+
+  <rect width="1280" height="340" fill="url(#bg)"/>
+
+  <!-- forecast motif: actual vs predicted series -->
+  <g transform="translate(0,0)">
+    <polyline fill="none" stroke="url(#accent)" stroke-width="3" opacity="0.9"
+      points="900,170 924,140 948,185 972,120 996,150 1020,110 1044,160 1068,130 1092,175 1116,125 1140,155 1164,118 1188,150 1206,135"/>
+    <polyline fill="none" stroke="#A78BFA" stroke-width="2" stroke-dasharray="5 5" opacity="0.65"
+      points="900,178 924,150 948,176 972,132 996,158 1020,122 1044,150 1068,142 1092,166 1116,136 1140,148 1164,130 1188,142 1206,146"/>
+    <circle cx="1020" cy="110" r="5" fill="#7DD3FC"/>
+    <circle cx="1164" cy="118" r="5" fill="#7DD3FC"/>
+  </g>
+
+  <!-- kicker -->
+  <text class="t" x="64" y="78" fill="#7DD3FC" font-size="17" font-weight="700" letter-spacing="3">TIME-SERIES FORECASTING · DEEP LEARNING</text>
+
+  <!-- title -->
+  <text class="t" x="62" y="150" fill="#F2F5FB" font-size="62" font-weight="800">Hybrid AR–LSTM</text>
+
+  <!-- accent rule -->
+  <rect x="64" y="172" width="150" height="5" rx="2.5" fill="url(#accent)"/>
+
+  <!-- subtitle -->
+  <text class="t" x="64" y="212" fill="#AEB7CE" font-size="23" font-weight="500">Linear + nonlinear forecasting — AR models the trend, LSTM the residuals</text>
+
+  <!-- stage chips -->
+  <g class="t" font-size="16" font-weight="600">
+    <rect x="64"  y="262" width="118" height="36" rx="18" fill="#1C2440" stroke="#2E3A5E"/>
+    <text x="123" y="285" fill="#DCE3F4" text-anchor="middle">AR · linear</text>
+    <rect x="194" y="262" width="104" height="36" rx="18" fill="#1C2440" stroke="#2E3A5E"/>
+    <text x="246" y="285" fill="#DCE3F4" text-anchor="middle">residuals</text>
+    <rect x="310" y="262" width="168" height="36" rx="18" fill="#1C2440" stroke="#2E3A5E"/>
+    <text x="394" y="285" fill="#DCE3F4" text-anchor="middle">LSTM · nonlinear</text>
+    <rect x="490" y="262" width="82"  height="36" rx="18" fill="#1C2440" stroke="#2E3A5E"/>
+    <text x="531" y="285" fill="#DCE3F4" text-anchor="middle">hybrid</text>
+  </g>
+</svg>
